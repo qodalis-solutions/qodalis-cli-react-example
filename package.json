@@ -13,7 +13,7 @@
     "@qodalis/cli-core": "^2.13.0",
     "@qodalis/cli-files": "^2.13.0",
     "@qodalis/cli-guid": "^2.13.0",
-    "@qodalis/cli-users": "^2.12.2",
+    "@qodalis/cli-users": "^2.13.0",
     "@qodalis/react-cli": "^2.13.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
