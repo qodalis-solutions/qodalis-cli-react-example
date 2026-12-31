@@ -9,14 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@qodalis/cli": "^3.4.0",
-    "@qodalis/cli-core": "^3.4.0",
-    "@qodalis/cli-files": "^3.4.0",
-    "@qodalis/cli-guid": "^3.4.0",
-    "@qodalis/cli-panel": "^3.4.0",
-    "@qodalis/cli-preset-standard": "^3.4.0",
-    "@qodalis/cli-users": "^3.4.0",
-    "@qodalis/react-cli": "^3.4.0",
+    "@qodalis/cli": "^3.5.0",
+    "@qodalis/cli-core": "^3.5.0",
+    "@qodalis/cli-files": "^3.5.0",
+    "@qodalis/cli-guid": "^3.5.0",
+    "@qodalis/cli-panel": "^3.5.0",
+    "@qodalis/cli-preset-standard": "^3.5.0",
+    "@qodalis/cli-users": "^3.5.0",
+    "@qodalis/react-cli": "^3.5.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
